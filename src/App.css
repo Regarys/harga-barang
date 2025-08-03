@@ -1,0 +1,66 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background: #24336F;
+  font-family : 'Arimo', sans-serif;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container h1 {
+  color: #FBDB12;
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+.container table{
+  width: 100%;
+  max-width: 400px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border: 1px solid #BEA42E;
+  text-align: left;
+}
+
+.container table th{
+  color: #FBDB12;
+  border: 1px solid #BEA42E;
+  padding: 5px;
+}
+
+.container table td{
+  color: #fff;
+  padding: 5px;
+  border: 1px solid #BEA42E;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+}
+
+.container .search-bar{
+  background: #0C6969;
+  border: 1px solid #BEA42E;
+  border-radius: 4px;
+  height: 30px;
+  width: 300px;
+  margin: 20px;
+  color: #fff;
+  padding: 5px 10px;
+}
+
+.container .search-bar:focus {
+  outline: none; /* hilangkan outline default */
+  border: 1px solid #FBDB12; /* warna border saat fokus */
+  box-shadow: 0 0 4px #FBDB12; /* efek glow halus */
+  background: #115b5b; /* opsional: sedikit lebih terang */
+}
