@@ -30,28 +30,30 @@ function App() {
       <div className="container">
         <h1>Daftar Barang</h1>
         <input type="text" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="search-bar"/>
-        <table>
-          <thead>
-            <tr>
-              <th>Nama Barang</th>
-              <th>Harga</th>
-            </tr>
-          </thead>
-          <tbody>
-            {filteredData.length > 0 ? (
-            filteredData.map((barang) => (
-              <tr key={barang.ID}>
-                <td>{barang["Nama Barang"]}</td>
-                <td>{barang["Harga Barang"]}</td>
+        <div className="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Nama Barang</th>
+                <th>Harga</th>
               </tr>
-            ))
-          ) : (
-            <tr>
-              <td colSpan="4">Data tidak ditemukan</td>
-            </tr>
-          )}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {filteredData.length > 0 ? (
+                filteredData.map((barang) => (
+                  <tr key={barang.ID}>
+                    <td>{barang["Nama Barang"]}</td>
+                    <td>{barang["Harga Barang"]}</td>
+                  </tr>
+                ))
+              ) : (
+                  <tr>
+                    <td colSpan="4">Data tidak ditemukan</td>
+                  </tr>
+                )}
+            </tbody>
+          </table>
+        </div>
       </div>
     </>
   )
